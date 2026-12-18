@@ -1,12 +1,21 @@
 # Hola, soy Clinton Mejía 👋
 
-**Full-Stack Developer** · Egresado de Ingeniería de Sistemas de Información
+**Full-Stack Developer**
 
 ### 🛠️ Stack
 
-[![My Skills](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,nestjs,java,spring,mysql,postgres,git,docker)](https://skillicons.dev)
-
-### 🚀 Proyectos
-
-- **[Paperly](https://github.com/clix002/Paperly)** — Gestión y firma de documentos de RR. HH. con historial de cambios.
-- **[BoltFlow](https://github.com/clix002/boltflow)** — Tablero de tareas por iteración vinculado con ramas de GitHub.
+<p>
+  <img src="https://skillicons.dev/icons?i=ts" title="TypeScript" alt="TypeScript" height="42" />
+  <img src="https://skillicons.dev/icons?i=react" title="React" alt="React" height="42" />
+  <img src="https://skillicons.dev/icons?i=nextjs" title="Next.js" alt="Next.js" height="42" />
+  <img src="https://skillicons.dev/icons?i=tailwind" title="Tailwind CSS" alt="Tailwind CSS" height="42" />
+  <img src="https://skillicons.dev/icons?i=nodejs" title="Node.js" alt="Node.js" height="42" />
+  <img src="https://skillicons.dev/icons?i=express" title="Express" alt="Express" height="42" />
+  <img src="https://skillicons.dev/icons?i=nestjs" title="NestJS" alt="NestJS" height="42" />
+  <img src="https://skillicons.dev/icons?i=java" title="Java" alt="Java" height="42" />
+  <img src="https://skillicons.dev/icons?i=spring" title="Spring Boot" alt="Spring Boot" height="42" />
+  <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" height="42" />
+  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" height="42" />
+  <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" height="42" />
+  <img src="https://skillicons.dev/icons?i=docker" title="Docker" alt="Docker" height="42" />
+</p>
